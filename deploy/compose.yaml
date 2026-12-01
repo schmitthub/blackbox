@@ -17,7 +17,7 @@ services:
       retries: 30
 
   migrate:
-    image: ghcr.io/pressly/goose:v3.30.1@sha256:43daef7c47f1ac9b48caa81edc92909964ce0dfb4fcf428a9dee5462cd86affe
+    image: ghcr.io/pressly/goose:v3.30.2@sha256:2575c586049687ce1c9e394d9b2a85cfc2f25937449ede1a0b1542f8145d2e29
     command: ["up"]
     environment:
       GOOSE_DRIVER: postgres
